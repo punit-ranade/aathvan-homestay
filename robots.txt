@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://punit-ranade.github.io/aathvan-homestay/sitemap.xml
