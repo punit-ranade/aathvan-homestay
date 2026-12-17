@@ -22,3 +22,29 @@ body{font-size:16px;line-height:1.8}
  .nav{font-size:14px}
  .gallery-item>span{font-size:8px}
 }
+/* Final type scale: 20 / 17 / 15, with smaller labels kept legible */
+body{font-size:17px;line-height:1.8}
+.nav{font-size:15px}
+.hero-desc{font-size:17px;line-height:1.85}
+.hero-link{font-size:15px}
+.intro-text p,.section-title-row>p,.amenities-copy>p,.location-copy p{font-size:17px;line-height:1.85}
+.inline-link,.room-info p,.stay-facts span,.amenity-list small,.faq-list details p,.contact-content>p{font-size:15px;line-height:1.8}
+.room-info h3{font-size:20px}
+.amenity-list b{font-size:17px}
+.faq-list summary{font-size:17px}
+.button,.nav-book{font-size:15px}
+.footer{font-size:13px}
+.hero-bottom{font-size:12px}
+.section-kicker,.eyebrow{font-size:12px}
+.room-number,.gallery-item>span,.map-marker small,.map-coordinates,.guest-note-caption{font-size:11px}
+.stay-facts>a{font-size:15px}
+@media(max-width:560px){
+ body{font-size:17px}
+ .hero-desc{font-size:17px}
+ .intro-text p,.section-title-row>p,.amenities-copy>p,.location-copy p{font-size:17px}
+ .room-info p,.amenity-list small,.faq-list details p,.contact-content>p{font-size:15px}
+ .faq-list summary{font-size:17px}
+ .nav{font-size:16px}
+ .gallery-item>span{font-size:10px}
+ .button{font-size:15px}
+}
